@@ -22,7 +22,7 @@ Las plataformas de redes sociales son herramientas poderosas. Pero construir tod
 
 ### 1. No controlas la plataforma
 
-Facebook cambia su algoritmo constantemente. Un mes tus publicaciones llegan a miles de personas; al mes siguiente, apenas a cien. En 2026, se estima que el alcance orgánico en Facebook es de apenas **2 a 5% de tus seguidores**. Eso significa que si tienes 1,000 seguidores, solo entre 20 y 50 personas ven tu publicación.
+Facebook cambia su algoritmo constantemente. Un mes tus publicaciones llegan a miles de personas; al mes siguiente, apenas a cien. En 2026, una publicación promedio de una marca en Facebook llega a solo alrededor del **1.25% de los seguidores de una página**, y hasta las páginas más pequeñas, con menos de 5,000 seguidores, promedian cerca del 4.35% (Socialinsider, agosto de 2026). Eso significa que una página con 1,000 seguidores llega a unas 13 a 44 personas por publicación.
 
 No tienes ningún control sobre estos cambios. Tu negocio queda a merced de lo que Meta, TikTok o X decidan priorizar después.
 
@@ -86,6 +86,16 @@ Ya no. En 2026, conseguir un sitio web profesional para un pequeño negocio es m
 
 En [Birky Studio](/es/#productos) construimos sitios web específicamente para pequeños negocios: rápidos, adaptados al móvil y diseñados para convertir visitantes en clientes. También configuramos [agentes de IA](/es/blog/how-ai-agents-change-small-business-support) que pueden atender consultas de clientes en tu sitio automáticamente, incluso cuando ya terminaste tu horario.
 
+## ¿Cuánto Cuesta Realmente un Sitio Web en 2026?
+
+Para un pequeño negocio, un sitio web hecho profesionalmente en 2026 cae en tres rangos de precio, todos de pago único y sin ataduras a una plataforma mensual:
+
+- **Starter $499:** un sitio limpio y rápido de una a tres páginas que cubre quién eres, qué vendes y cómo contactarte.
+- **Professional $999:** un sitio de varias páginas con estructura SEO, formulario de contacto o reservas y espacio para un portafolio o un menú.
+- **Premium $1,999:** un desarrollo totalmente a medida con apoyo de redacción, captura de prospectos y todo lo necesario para posicionar y convertir.
+
+Eso es menos que un solo mes del presupuesto de publicidad de la mayoría, y a diferencia de una página de redes sociales es un activo que te pertenece y conservas. Compáralo con una plantilla de $300 que vas a superar en un año, o con la retención de más de $15,000 de una agencia que la mayoría de los pequeños negocios nunca necesita.
+
 ## Qué hacer ahora mismo
 
 Si hoy dependes solo de las redes sociales para tu negocio, este es tu plan de acción:
@@ -94,6 +104,20 @@ Si hoy dependes solo de las redes sociales para tu negocio, este es tu plan de a
 2. **Arma un sitio simple de una sola página.** No tiene que ser lujoso. El nombre de tu negocio, lo que haces, fotos de tu trabajo y una forma de contactarte, eso basta para empezar.
 3. **Actualiza tus biografías en redes sociales.** Agrega un enlace a tu sitio web en todas las plataformas.
 4. **Publica con propósito.** Cada cierta cantidad de publicaciones, recuérdale a tus seguidores que visiten tu sitio web para más información o para reservar o comprar.
+
+## Preguntas Frecuentes
+
+**¿De verdad necesito un sitio web si ya tengo una página de Facebook?**
+Sí. Una página de Facebook es espacio alquilado que no controlas. Un sitio web es la única pieza de tu presencia en línea que te pertenece, y es lo que aparece cuando los clientes te buscan en Google.
+
+**¿Qué porcentaje de mis seguidores de Facebook ve realmente mis publicaciones?**
+En promedio, alrededor del 1.25% de los seguidores de una página por publicación en 2026, así que una página con 1,000 seguidores llega a unas 13 personas de forma orgánica. Por eso las redes sociales solas no pueden sostener un negocio.
+
+**¿Puedo empezar con un sitio web de una sola página?**
+Claro que sí. Una sola página bien hecha, con tus servicios, fotos y un formulario de contacto, basta para verte creíble y capturar prospectos, y puedes agregar más páginas a medida que creces.
+
+**¿Cuánto tiempo toma lanzar el sitio web de un pequeño negocio?**
+Con un alcance claro, la mayoría de los sitios de pequeños negocios salen en línea en dos o tres días, no en las semanas que toma una agencia tradicional.
 
 ## ¿Listo para poner tu negocio en línea?
 

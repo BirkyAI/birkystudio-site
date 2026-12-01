@@ -38,7 +38,7 @@ Si alguien salta directo a "elige una paleta de colores" sin entender tu negocio
 
 ### 2. Diseña pensando primero en el móvil
 
-Más del 60% del tráfico web hoy viene de teléfonos. Tu sitio tiene que verse y funcionar perfecto en una pantalla pequeña. Pide ver su portafolio en tu teléfono, no solo en una laptop.
+A octubre de 2026, alrededor del 61% del tráfico web mundial viene de dispositivos móviles (StatCounter). Tu sitio tiene que verse y funcionar perfecto en una pantalla pequeña. Pide ver su portafolio en tu teléfono, no solo en una laptop.
 
 ### 3. Entiende de SEO
 
@@ -75,6 +75,16 @@ Busca sitios web de negocios reales en su portafolio, no solo sitios de demostra
 
 Para la mayoría de los pequeños negocios, un freelancer con experiencia o un estudio pequeño (¡como nosotros!) es el punto justo: atención personal sin precios de gran empresa.
 
+## Cómo Se Ve un Buen Proceso de Diseño
+
+El precio importa, pero cómo trabaja un diseñador te dice aún más. Este es el proceso que usamos en Birky Studio, y lo que deberías esperar de cualquiera que contrates:
+
+1. **Una llamada corta de descubrimiento.** Preguntamos a qué se dedica tu negocio, quién te compra y qué necesita lograr un sitio web para ti, antes de hablar de diseño.
+2. **Un alcance y un precio fijos por escrito.** Conoces las páginas, las funciones y el costo antes de que empecemos, sin facturas sorpresa después.
+3. **Un primer borrador en pocos días.** Los sitios estáticos se construyen rápido, así que ves una versión real de tu sitio temprano, no un boceto.
+4. **Tus ediciones incluidas.** Obtienes una forma simple de cambiar tus propios textos, fotos y precios, sin llamar a un desarrollador en cada actualización.
+5. **Lanzamiento y luego soporte en tus términos.** Después de que el sitio sale en vivo, tú eliges si quieres ayuda continua. De cualquier forma, el dominio, el hospedaje y el contenido son tuyos.
+
 ## Las Preguntas Correctas Antes de Contratar
 
 Esta es una lista rápida para tu primera conversación:
@@ -101,6 +111,20 @@ Seamos honestos: herramientas como Wix y Squarespace han mejorado bastante. Si t
 - Quieres un sitio que crezca junto con tu negocio
 
 Un sitio profesional se paga solo cuando te trae aunque sea uno o dos clientes extra al mes.
+
+## Preguntas Frecuentes
+
+**¿Cuánto debería costar el sitio web de un pequeño negocio en 2026?**
+Un sitio enfocado de una a tres páginas con un estudio pequeño arranca alrededor de $499, un sitio de varias páginas con SEO y formularios ronda los $999, y un desarrollo totalmente a medida con redacción está por los $1,999. Desconfía de un paquete de "todo incluido" por $300, y rara vez necesitas una agencia de $20,000.
+
+**¿Contrato a un freelancer o a una agencia?**
+Para la mayoría de los pequeños negocios, un freelancer con experiencia o un estudio pequeño es el punto justo: atención personal y plazos más rápidos sin precios de gran empresa. Elige una agencia solo cuando el proyecto sea realmente grande o necesite un equipo completo.
+
+**¿Cuánto tiempo toma construir un sitio web?**
+Con un alcance claro, un estudio pequeño puede lanzar un sitio en días, no en meses. El proceso de una agencia tradicional suele tomar de cuatro a ocho semanas.
+
+**¿El sitio web es mío si lo construye otra persona?**
+Debería serlo. Exige que el dominio, el hospedaje y el contenido estén registrados a tu nombre. Si un diseñador solo quiere hospedar todo bajo su propia cuenta, mejor aléjate.
 
 ## ¿Listo para Empezar?
 

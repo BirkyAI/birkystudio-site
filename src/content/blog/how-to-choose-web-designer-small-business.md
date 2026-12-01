@@ -38,7 +38,7 @@ If someone jumps straight to "pick a color scheme" without understanding your bu
 
 ### 2. They Build for Mobile First
 
-Over 60% of web traffic now comes from phones. Your site needs to look and work perfectly on a small screen. Ask to see their portfolio on your phone, not just on a laptop.
+As of October 2026, roughly 61% of web traffic worldwide comes from mobile devices (StatCounter). Your site needs to look and work perfectly on a small screen. Ask to see their portfolio on your phone, not just on a laptop.
 
 ### 3. They Understand SEO
 
@@ -75,6 +75,16 @@ Look for actual business websites in their portfolio, not just demo sites. Bette
 
 For most small businesses, a skilled freelancer or a small studio (like us!) hits the sweet spot, personal attention without enterprise pricing.
 
+## What a Good Design Process Looks Like
+
+Price matters, but how a designer works tells you even more. Here is the process we use at Birky Studio, and what you should expect from anyone you hire:
+
+1. **A short discovery call.** We ask what your business does, who buys from you and what a website needs to do for you, before talking about design.
+2. **A fixed scope and price in writing.** You know the pages, the features and the cost before we start, with no surprise invoices later.
+3. **A first draft within a few days.** Static sites are fast to build, so you see a real version of your site early, not a mockup.
+4. **Your edits built in.** You get a simple way to change your own text, photos and prices, without calling a developer for every update.
+5. **Launch, then support on your terms.** After the site goes live, you choose whether you want ongoing help. You own the domain, the hosting and the content either way.
+
 ## The Right Questions to Ask Before Hiring
 
 Here's a quick checklist for your first conversation:
@@ -101,6 +111,20 @@ Let's be honest, tools like Wix and Squarespace have gotten pretty good. If you'
 - You want a site that grows with your business
 
 A professional site pays for itself when it brings in even one or two extra customers per month.
+
+## Frequently Asked Questions
+
+**How much should a small business website cost in 2026?**
+A focused one to three page site from a small studio starts around $499, a multi-page site with SEO and forms runs about $999, and a full custom build with copywriting is around $1,999. Be wary of a $300 "everything included" package, and you rarely need a $20,000 agency.
+
+**Should I hire a freelancer or an agency?**
+For most small businesses a skilled freelancer or small studio is the sweet spot: personal attention and faster timelines without enterprise pricing. Choose an agency only when the project is genuinely large or needs a whole team.
+
+**How long does it take to build a website?**
+With a clear scope, a small studio can launch a site in days rather than months. A traditional agency process often takes four to eight weeks.
+
+**Do I own my website if someone else builds it?**
+You should. Insist that the domain, hosting and content are registered in your name. If a designer will only host everything under their own account, walk away.
 
 ## Ready to Get Started?
 

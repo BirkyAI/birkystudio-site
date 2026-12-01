@@ -22,7 +22,7 @@ Social media platforms are powerful tools. But building your entire online prese
 
 ### 1. You Don't Control the Platform
 
-Facebook changes its algorithm constantly. One month your posts reach thousands of people; the next month, barely a hundred. In 2026, organic reach on Facebook is estimated at just **2-5% of your followers**. That means if you have 1,000 followers, only 20-50 people see your post.
+Facebook changes its algorithm constantly. One month your posts reach thousands of people; the next month, barely a hundred. In 2026, the average Facebook brand post reaches only about **1.25% of a page's followers**, and even the smallest pages, under 5,000 followers, average around 4.35% (Socialinsider, August 2026). That means a page with 1,000 followers reaches roughly 13 to 44 people per post.
 
 You have zero control over these changes. Your business is at the mercy of whatever Meta, TikTok, or X decides to prioritize next.
 
@@ -86,6 +86,16 @@ Not anymore. In 2026, getting a professional small business website is faster an
 
 At [Birky Studio](/#products), we build websites specifically for small businesses, fast, mobile-friendly, and designed to turn visitors into customers. We also set up [AI agents](/blog/how-ai-agents-change-small-business-support) that can handle customer inquiries on your site automatically, even when you're off the clock.
 
+## How Much Does a Website Actually Cost in 2026?
+
+For a small business, a professionally built website in 2026 falls into three price bands, all one-time costs with no monthly platform lock-in:
+
+- **Starter $499:** a clean, fast one to three page site that covers who you are, what you sell and how to contact you.
+- **Professional $999:** a multi-page site with SEO structure, a contact or booking form and room for a portfolio or menu.
+- **Premium $1,999:** a full custom build with copywriting support, lead capture and everything needed to rank and convert.
+
+That is less than a single month of most ad budgets, and unlike a social media page it is an asset you own and keep. Compare it with a $300 template you will outgrow in a year, or the $15,000-plus agency retainer most small businesses never need.
+
 ## What To Do Right Now
 
 If you're currently relying only on social media for your business, here's your action plan:
@@ -94,6 +104,20 @@ If you're currently relying only on social media for your business, here's your 
 2. **Set up a simple one-page website.** It doesn't have to be fancy. Your business name, what you do, photos of your work, and a way to contact you, that's enough to start.
 3. **Update your social media bios.** Add a link to your website on every platform.
 4. **Post with purpose.** Every few posts, remind followers to visit your website for more information or to book/buy.
+
+## Frequently Asked Questions
+
+**Do I really need a website if I already have a Facebook page?**
+Yes. A Facebook page is rented space you do not control. A website is the one piece of your online presence you own, and it is what shows up when customers search Google for what you sell.
+
+**What percentage of my Facebook followers actually see my posts?**
+On average about 1.25% of a page's followers per post in 2026, so a page with 1,000 followers reaches roughly 13 people organically. That is why social media alone cannot carry a business.
+
+**Can I start with a one-page website?**
+Absolutely. A single well-built page with your services, photos and a contact form is enough to look credible and capture leads, and you can add more pages as you grow.
+
+**How long does it take to launch a small business website?**
+With a focused build, most small business sites go live in two to three days, not the weeks a traditional agency takes.
 
 ## Ready to Get Your Business Online?
 
