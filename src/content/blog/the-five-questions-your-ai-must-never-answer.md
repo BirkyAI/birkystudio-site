@@ -20,7 +20,7 @@ There is a rule being written into real estate law right now about AI, and it ap
 
 > "The rule only works if someone defines 'licensed work.' Answering a buyer's question about a listing, booking a showing, and discussing price all sit at different points on that line. For anyone building lead-response or assistant tools, the practical side is the audit trail. You'd need a record of which messages the AI sent, which a licensee approved, and what the agent could see when they signed off."
 
-Two things come out of that, and neither is about licences. First, there is a line between answering and deciding, and you have to draw it. Second, whatever it says has to be recorded, so that when someone asks who promised what, there is an answer that is not a shrug.
+Two things come out of that, and neither is about licenses. First, there is a line between answering and deciding, and you have to draw it. Second, whatever it says has to be recorded, so that when someone asks who promised what, there is an answer that is not a shrug.
 
 ## What most businesses buy by accident
 
@@ -72,7 +72,7 @@ If you want the blunt version of what owners ask before they buy, I answered the
 
 Two ways in. The [Text Receptionist](/products/text-receptionist/) answers WhatsApp around the clock for $297 one-time, in English and Spanish, with setup and training included. The [Voice Receptionist](/products/voice-receptionist/) adds your phone calls for $550 one-time, plus roughly $30 to $50 a month paid directly to the phone service for call usage, at cost, with no markup from me.
 
-Either one can sit on top of the Base Agent, the $1,297 system that stores and chases every enquiry and keeps your rules and the message log in your own workspace, if you want the full layer underneath. If you are weighing the smaller step first, I wrote about [what $297 buys before you spend $1,297](/blog/what-297-buys-before-1297/). Keeping any of it healthy afterwards is Care and Maintenance at $97/mo, or the Business AI Partner at $197/mo for ongoing changes and priority help. Prices are frozen as of late 2026 and written in USD.
+Either one can sit on top of the Base Agent, the $1,297 system that stores and chases every inquiry and keeps your rules and the message log in your own workspace, if you want the full layer underneath. If you are weighing the smaller step first, I wrote about [what $297 buys before you spend $1,297](/blog/what-297-buys-before-1297/). Keeping any of it healthy afterwards is Care and Maintenance at $97/mo, or the Business AI Partner at $197/mo for ongoing changes and priority help. Prices are frozen as of late 2026 and written in USD.
 
 ## Try it
 

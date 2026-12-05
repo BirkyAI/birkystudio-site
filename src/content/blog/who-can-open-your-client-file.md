@@ -61,7 +61,7 @@ Ask it of every AI tool you touch, including mine. If the answer is not written 
 
 The Base Agent is one answer to the six-row list, and the part that matters for this post is where it lives, not what it says.
 
-It runs on its own small always-on server, in your name, connected to your website, your email and a Notion CRM built for your business. Every enquiry is read, sorted, saved, answered and followed up from there, and the client record sits in your workspace rather than in a vendor's seat. We do not take a copy of your customer list for ourselves. When you want the data, it is already yours, in a format you can open.
+It runs on its own small always-on server, in your name, connected to your website, your email and a Notion CRM built for your business. Every inquiry is read, sorted, saved, answered and followed up from there, and the client record sits in your workspace rather than in a vendor's seat. We do not take a copy of your customer list for ourselves. When you want the data, it is already yours, in a format you can open.
 
 If your records are spread over several systems and several people, that is usually not one problem but four, and it is worth mapping before anything gets connected. The [Custom Assessment](/products/custom-assessment/) is the 45-minute interview where we go through how the business actually runs, including where each record lives today, and you get a written report naming which blocks fix which problem and what each fix is worth to you. It is $349 solo or $999 for a business with staff, and the fee credits in full against the blocks you go on to buy, capped at the fee and valid for 30 days.
 
