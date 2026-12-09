@@ -8,7 +8,7 @@ lang: "en"
 author: "Luna Jerney"
 ---
 
-> "I have lead inquiries that come in all day. I rely on our agents to hook them up for MLS alerts via our IDX -- but unfortunately barely anyone does it."
+> "I have lead inquiries that come in all day. I rely on our agents to hook them up for MLS alerts via our IDX, but unfortunately barely anyone does it."
 
 That is a brokerage owner on r/RealEstateTechnology, and the word doing the work in that sentence is *barely*. Setting up an alert takes about thirty seconds and puts a live search in front of a lead, which is why nobody argues that the step is worth doing. It still does not happen, because it belongs to nobody and has no deadline attached to it.
 

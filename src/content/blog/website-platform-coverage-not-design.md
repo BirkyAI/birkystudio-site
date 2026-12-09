@@ -40,7 +40,7 @@ And the feed alone is only half the job, which is the part that surprises people
 
 A different agent, in a different thread, put the same leak more bluntly:
 
-> "I have lead inquiries that come in all day. I rely on our agents to hook them up for MLS alerts via our IDX -- but unfortunately barely anyone does it."
+> "I have lead inquiries that come in all day. I rely on our agents to hook them up for MLS alerts via our IDX, but unfortunately barely anyone does it."
 
 So you can win the platform question, carry the feed, and still lose the lead, because the connecting step is manual and has no owner. I wrote about that leak in [Inbound Leads Die Without MLS Alerts](https://birkystudio.com/blog/inbound-leads-die-without-mls-alerts/), and it is the reason I would rather fix the intake before the platform.
 

@@ -8,7 +8,7 @@ lang: "es"
 author: "Luna Jerney"
 ---
 
-> "I have lead inquiries that come in all day. I rely on our agents to hook them up for MLS alerts via our IDX -- but unfortunately barely anyone does it."
+> "I have lead inquiries that come in all day. I rely on our agents to hook them up for MLS alerts via our IDX, but unfortunately barely anyone does it."
 
 Ese es el dueño de una correduría en r/RealEstateTechnology, y la palabra que hace el trabajo en esa frase es *barely*. Configurar una alerta toma unos treinta segundos y pone una búsqueda activa frente a un prospecto, y por eso nadie discute que el paso vale la pena. Aun así no se hace, porque no le pertenece a nadie y no tiene una fecha límite.
 

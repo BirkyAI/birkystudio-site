@@ -40,7 +40,7 @@ Y el feed por sí solo es apenas la mitad del trabajo, que es la parte que sorpr
 
 Otro agente, en otro hilo, describió la misma fuga con más franqueza:
 
-> "I have lead inquiries that come in all day. I rely on our agents to hook them up for MLS alerts via our IDX -- but unfortunately barely anyone does it."
+> "I have lead inquiries that come in all day. I rely on our agents to hook them up for MLS alerts via our IDX, but unfortunately barely anyone does it."
 
 Así que puedes ganar la pregunta de la plataforma, incluir el feed, y aun así perder al prospecto, porque el paso que conecta es manual y no tiene dueño. Escribí sobre esa fuga en [Los prospectos mueren sin alertas MLS](https://birkystudio.com/es/blog/inbound-leads-die-without-mls-alerts/), y es la razón por la que prefiero arreglar la captación de prospectos antes que la plataforma.
 
