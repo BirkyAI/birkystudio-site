@@ -56,7 +56,7 @@ Ese ejemplo es un compuesto para una correduría pequeña, no el documento de un
 
 La última fila es a propósito. No nos conectamos a tu MLS. El Agente Base corre en su propio servidor pequeño, siempre encendido y a tu nombre, conectado a tu sitio web, tu correo y un CRM en Notion hecho para tu negocio, y la búsqueda de propiedades queda fuera de lo que hace. Eso te cuesta algo real: cuando un cliente pide el historial de un listing, una persona todavía lo busca a mano. Prefiero decirlo así de claro que dibujar una flecha hacia un sistema que no tenemos licencia para tocar.
 
-Si el recorrido es la parte en la que quieres ayuda antes de que se conecte algo, la [Auditoría Gratis de 15 Minutos](/es/products/free-audit/) es exactamente lo que suena. Repasamos a qué alcanza cada herramienta hoy, y te vas sabiendo cuál conexión entregarías después.
+Si el recorrido es la parte en la que quieres ayuda antes de que se conecte algo, el primer paso es simplemente [decirnos qué usas hoy](https://birkystudio.com/es/contacto/), y repasamos a qué alcanza cada herramienta, así te vas sabiendo cuál conexión entregarías después.
 
 ## El día en que cambia la contraseña
 

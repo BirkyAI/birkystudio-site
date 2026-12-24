@@ -56,7 +56,7 @@ That example is a composite for a small brokerage, not one client's document, bu
 
 The last row is deliberate. We do not connect to your MLS. The Base Agent runs on its own small always-on server in your name, connected to your website, your email and a Notion CRM built for your business, and property search sits outside what it does. That costs you something real: when a client asks for a listing's history, a person still looks it up by hand. I would rather say that plainly than draw an arrow into a system we have no licence to touch.
 
-If the walk-through is the part you want help with before anything gets connected, the [Free 15-Minute Audit](/products/free-audit/) is exactly what it sounds like. We go through what each tool can reach today, and you leave knowing which connection you would be handing over next.
+If the walk-through is the part you want help with before anything gets connected, the first step is simply [telling us what you use today](https://birkystudio.com/contact/), and we walk you through what each tool can reach, so you leave knowing which connection you would be handing over next.
 
 ## The day the password changes
 

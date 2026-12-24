@@ -9,36 +9,6 @@
 export const products = [
   // ─────────────── START HERE: THE ASSESSMENTS ───────────────
   {
-    slug: 'free-audit',
-    category: 'Start here',
-    icon: '🔍',
-    accent: 'var(--bs-bg-raised)',
-    name: 'Free 15-Minute Audit',
-    tagline: 'One short conversation, and we name the one thing costing you the most time',
-    price: 'Free',
-    priceNote: '15 minutes, no obligation',
-    whatItIs:
-      'A short conversation, fifteen minutes, where we look at how your business actually runs and find the single biggest thing eating your time. You leave with one real problem named, and one tool that fixes it. That tool is almost always the base agent, which is why this call exists.',
-    included: [
-      '15 minutes, by call or by message, whichever suits you',
-      'We find the ONE bottleneck, not a list of twenty',
-      'We tell you plainly which product removes it',
-      'No fee, no obligation, nothing to buy',
-    ],
-    boundaries: [
-      'It names ONE bottleneck. If you have several problems, that is the Custom Assessment',
-      'It is a conversation, not a written report. The report comes with the Custom Assessment',
-      'We will not push the paid assessment on you if the base agent alone already fixes your problem',
-    ],
-    delivery: 'Book any time. Usually within a few days.',
-    bestFor: 'Anyone who wants to see where their time is actually going before spending money.',
-    faqs: [
-      { q: 'Is it really free?', a: 'Yes. Fifteen minutes, no fee, no obligation. It exists so you can see clearly whether the base agent is worth it for you.' },
-      { q: 'What if I only want the features that are already in the base agent?', a: 'Then this is exactly the right place to start. Book the free audit. If the base agent fixes your problem, you never need the paid assessment at all.' },
-      { q: 'What if I have several problems, not one?', a: 'Then we move you to the Custom Assessment, which maps several problems to several blocks and shows you the money math on each.' },
-    ],
-  },
-  {
     slug: 'custom-assessment',
     category: 'Start here',
     icon: '📋',
@@ -57,7 +27,7 @@ export const products = [
       'The fee credits in full against your blocks',
     ],
     boundaries: [
-      'For custom builds only. If the base agent alone fixes your problem, book the free audit instead and pay nothing',
+      'For custom builds only. If the base agent alone fixes your problem, you only need the base agent, no assessment',
       'The fee credits against BLOCKS, never against the base agent install',
       'The credit is capped at the fee and valid for 30 days',
       'It is a plan, not an install. Building starts afterwards',
@@ -68,7 +38,7 @@ export const products = [
     faqs: [
       { q: 'Why is there a solo and a business price?', a: 'A solo agent loses a commission when a lead goes cold. A business with staff loses team hours. The return is calculated differently, so the assessment is priced differently.' },
       { q: 'Does the fee go to waste?', a: 'No. It credits in full against the blocks you buy, capped at the fee and valid for 30 days.' },
-      { q: 'Do I need this to buy the base agent?', a: 'No. If the base agent alone fixes your problem, book the free audit. The paid assessment is only for custom builds.' },
+      { q: 'Do I need this to buy the base agent?', a: 'No. If the base agent alone fixes your problem, you only need the base agent. The paid assessment is only for custom builds.' },
     ],
   },
 
@@ -106,7 +76,7 @@ export const products = [
     faqs: [
       { q: 'Do I need technical skills?', a: 'No. We set everything up, connect your accounts and walk you through it.' },
       { q: 'Does it live on my computer?', a: 'No, and that is on purpose. It runs on its own small always-on server, so it keeps working when your laptop is shut. We set that up for you at the lowest sensible cost.' },
-      { q: 'What if I only need the features already in the base agent?', a: 'Then start with the free 15-minute audit. If the base agent fixes your problem, you never need the paid assessment.' },
+      { q: 'What if I only need the features already in the base agent?', a: 'Then you only need the base agent. The paid assessment is only for custom builds.' },
       { q: 'Does it answer my customers?', a: 'It catches and chases your enquiries. Holding a full conversation with a customer, by phone or message, is the AI Receptionist, a separate product.' },
             { q: 'What is it built on?', a: 'The base agent is built on a Notion CRM we build for your business, connected to your website, your email and your WhatsApp. It runs on your own always-on server, so it keeps working when your computer is off.' },
           ],
@@ -183,7 +153,7 @@ export const products = [
     name: 'Text Receptionist',
     tagline: 'Someone answering your WhatsApp, day and night',
     price: '$297',
-    priceNote: 'one-time · optional support from $97/month',
+    priceNote: 'one-time · optional support $29/month',
     whatItIs:
       'Someone who answers your WhatsApp messages 24/7, replying to common questions, taking down details, and never leaving a customer on read.',
     included: [
@@ -196,7 +166,7 @@ export const products = [
     boundaries: [
       'WhatsApp text only, no phone calls (that is the Voice Receptionist)',
       'Runs on your WhatsApp Business number; you provide access',
-      'Optional care from $97/month (Care & Maintenance) or $197/month (Business AI Partner)',
+      'Optional support $29/month, no setup fee, cancel anytime',
       'Does not send outbound marketing messages, WhatsApp requires customers to opt in first',
       'It works on its own. You do NOT need the base agent for it to answer your WhatsApp',
     ],
@@ -205,7 +175,7 @@ export const products = [
     faqs: [
       { q: 'Does it handle voice calls?', a: 'No, this is WhatsApp text. For phone calls choose the Voice Receptionist.' },
       { q: 'Do I need the base agent for this to work?', a: 'No. It answers your WhatsApp on its own. The base agent is what catches, stores and chases the leads if you want the full system.' },
-      { q: 'Do I need the support plan?', a: 'No, it is optional. Care & Maintenance is $97/month, and Business AI Partner is $197/month for ongoing tweaks and priority help.' },
+      { q: 'Do I need the support plan?', a: 'No, it is optional. Support is $29/month for ongoing tweaks and priority help.' },
             { q: 'What is it built on?', a: 'The Text Receptionist runs on your WhatsApp Business number and connects to a Notion CRM we build for you, so every conversation is saved and nothing gets lost.' },
           ],
   },
@@ -218,7 +188,7 @@ export const products = [
     name: 'Voice Receptionist',
     tagline: 'A receptionist for your phone and your WhatsApp, in one',
     price: '$550',
-    priceNote: 'setup · optional support from $97/month',
+    priceNote: 'setup · optional support $29/month',
     whatItIs:
       'A natural-sounding assistant that answers your phone calls 24/7 in English and Spanish, taking messages and forwarding urgent calls, so you never miss a customer again.',
     included: [
@@ -231,7 +201,7 @@ export const products = [
     ],
     boundaries: [
       'You pay around $30 to $50 a month directly to the phone service for call usage, we set it up at cost, no markup',
-      'Optional care from $97/month (Care & Maintenance) or $197/month (Business AI Partner)',
+      'Optional support $29/month, no setup fee, cancel anytime',
       'Handles incoming calls only, no cold outbound calling, that is restricted by law',
       'Requires a phone number you control and can forward',
       'It works on its own. You do NOT need the base agent for it to answer your calls',
@@ -239,7 +209,7 @@ export const products = [
     delivery: 'Live in 2–3 days.',
     bestFor: 'Any business that loses calls after hours or while busy.',
     faqs: [
-      { q: 'What are the running costs?', a: 'You pay around $30 to $50 a month directly to the phone service for call usage. That is at cost, no markup. Optional care is $97/month (Care & Maintenance) or $197/month (Business AI Partner).' },
+      { q: 'What are the running costs?', a: 'You pay around $30 to $50 a month directly to the phone service for call usage. That is at cost, no markup. Optional support is $29/month, no setup fee, cancel anytime.' },
       { q: 'Do I need the base agent for this to work?', a: 'No. It answers your calls and messages on its own. The base agent is the optional layer that catches, stores and chases leads.' },
       { q: 'Can it make outbound calls?', a: 'No. Inbound only, cold calling by computer is restricted by law.' },
             { q: 'What is it built on?', a: 'The Voice Receptionist runs on Vapi, the same AI voice platform that powers enterprise call centres, and connects to your phone number, your Google Calendar and a Notion CRM we build for you.' },

@@ -11,36 +11,6 @@
 export const products = [
   // ─────────────── PARA EMPEZAR: LAS EVALUACIONES ───────────────
   {
-    slug: 'free-audit',
-    category: 'Para empezar',
-    icon: '🔍',
-    accent: 'var(--bs-bg-raised)',
-    name: 'Auditoría Gratis de 15 Minutos',
-    tagline: 'Una conversación corta, y le ponemos nombre a lo que más tiempo te está costando',
-    price: 'Gratis',
-    priceNote: '15 minutos, sin compromiso',
-    whatItIs:
-      'Una conversación corta, de quince minutos, donde vemos cómo funciona de verdad el negocio y encontramos lo que más tiempo está consumiendo. De ahí sale un problema concreto, con nombre y apellido, y una herramienta que lo resuelve. Esa herramienta casi siempre es el agente base, y por eso existe esta llamada.',
-    included: [
-      '15 minutos, por llamada o por mensaje, como sea más cómodo',
-      'Encontramos el cuello de botella, no una lista de veinte',
-      'Decimos con claridad qué producto lo resuelve',
-      'Sin costo, sin compromiso, sin nada que comprar',
-    ],
-    boundaries: [
-      'Nombra UN problema. Si hay varios, eso es la Evaluación Personalizada',
-      'Es una conversación, no un reporte escrito. El reporte viene con la Evaluación Personalizada',
-      'No se empuja la evaluación pagada si el agente base por sí solo ya resuelve el problema',
-    ],
-    delivery: 'Se agenda cuando convenga. Normalmente en pocos días.',
-    bestFor: 'Cualquier negocio que quiera ver en qué se va el tiempo antes de gastar dinero.',
-    faqs: [
-      { q: '¿De verdad es gratis?', a: 'Sí. Quince minutos, sin costo y sin compromiso. Existe para que quede claro si el agente base vale la pena o no.' },
-      { q: '¿Y si solo se necesitan las funciones que ya trae el agente base?', a: 'Entonces se empieza aquí. Se agenda la auditoría gratis, se confirma que el agente base resuelve el problema, y la evaluación pagada no hace falta en absoluto.' },
-      { q: '¿Y si hay varios problemas, no uno?', a: 'Entonces pasamos a la Evaluación Personalizada, que mapea varios problemas a varios bloques y muestra los números de cada uno.' },
-    ],
-  },
-  {
     slug: 'custom-assessment',
     category: 'Para empezar',
     icon: '📋',
@@ -59,7 +29,7 @@ export const products = [
       'El costo se acredita completo contra los bloques',
     ],
     boundaries: [
-      'Es solo para proyectos a la medida. Si el agente base por sí solo resuelve el problema, mejor pide la auditoría gratis y no paga nada',
+      'Es solo para proyectos a la medida. Si el agente base por sí solo resuelve el problema, solo hace falta el agente base, sin evaluación',
       'El costo se acredita contra los BLOQUES, nunca contra la instalación del agente base',
       'El crédito tiene tope en el costo de la evaluación y vale 30 días',
       'Es un plan, no una instalación. La construcción empieza después',
@@ -70,7 +40,7 @@ export const products = [
     faqs: [
       { q: '¿Por qué hay precio solo y precio negocio?', a: 'Un agente solo pierde una comisión cuando un cliente se enfría. Un negocio con equipo pierde horas de trabajo. El retorno se calcula distinto, por eso la evaluación se cotiza distinto.' },
       { q: '¿El costo se pierde?', a: 'No. Se acredita completo contra los bloques que se compren, con tope en el costo y válido 30 días.' },
-      { q: '¿Hace falta para comprar el agente base?', a: 'No. Si el agente base resuelve el problema, pide la auditoría gratis. La evaluación pagada es solo para proyectos a la medida.' },
+      { q: '¿Hace falta para comprar el agente base?', a: 'No. Si el agente base resuelve el problema, solo hace falta el agente base. La evaluación pagada es solo para proyectos a la medida.' },
     ],
   },
 
@@ -108,7 +78,7 @@ export const products = [
     faqs: [
       { q: '¿Hacen falta conocimientos técnicos?', a: 'No. Lo dejamos todo listo, conectamos las cuentas y se explica paso a paso.' },
       { q: '¿Vive en mi computadora?', a: 'No, y es a propósito. Vive en su propio servidor pequeño encendido siempre, así sigue trabajando aunque la laptop esté apagada. Se deja listo al costo más bajo posible.' },
-      { q: '¿Y si solo se necesitan las funciones que ya trae el agente base?', a: 'Entonces se empieza con la auditoría gratis de 15 minutos. Si el agente base resuelve el problema, la evaluación pagada no hace falta.' },
+      { q: '¿Y si solo se necesitan las funciones que ya trae el agente base?', a: 'Entonces solo hace falta el agente base. La evaluación pagada es solo para proyectos a la medida.' },
       { q: '¿Contesta a mis clientes?', a: 'Atrapa y persigue las consultas. Sostener una conversación completa con un cliente, por teléfono o por mensaje, es la Recepcionista de IA, un producto aparte.' },
             { q: '¿Sobre qué está construido?', a: 'El agente base está construido sobre un CRM en Notion que hacemos para tu negocio, conectado a tu sitio web, tu correo y tu WhatsApp. Vive en tu propio servidor encendido siempre, así sigue trabajando aunque tu computadora esté apagada.' },
           ],
@@ -185,7 +155,7 @@ export const products = [
     name: 'Recepcionista de Texto',
     tagline: 'Tus mensajes de WhatsApp, siempre contestados',
     price: 'Q2,300',
-    priceNote: 'pago único · soporte opcional desde Q740/mes',
+    priceNote: 'pago único · soporte opcional Q221/mes',
     whatItIs: 'Alguien que contesta tus mensajes de WhatsApp a toda hora, responde las preguntas de siempre, toma los datos y nunca deja a un cliente en visto.',
     included: [
       'Respuestas de WhatsApp a toda hora, todos los días',
@@ -197,7 +167,7 @@ export const products = [
     boundaries: [
       'Solo texto por WhatsApp, no contesta llamadas (para eso está la Recepcionista de Voz)',
       'Trabaja en tu número de WhatsApp Business. Vos das el acceso',
-      'El cuidado continuo es opcional, Q740/mes (Cuidado y Mantenimiento) o Q1,500/mes (Socio de IA para Negocios)',
+      'El soporte opcional es Q221/mes, sin costo de alta, cancela cuando quieras',
       'No manda mensajes de promoción por su cuenta (las reglas de WhatsApp piden permiso previo)',
       'Funciona por sí solo. NO hace falta el agente base para que conteste tu WhatsApp',
     ],
@@ -206,7 +176,7 @@ export const products = [
     faqs: [
       { q: '¿Atiende llamadas de voz?', a: 'No, esto es texto por WhatsApp. Para llamadas telefónicas elige la Recepcionista de Voz.' },
       { q: '¿Hace falta el agente base para que funcione?', a: 'No. Contesta tu WhatsApp por sí solo. El agente base es la capa que atrapa, guarda y persigue los clientes si se quiere el sistema completo.' },
-      { q: '¿Hace falta el plan de soporte?', a: 'No, es opcional. Cuidado y Mantenimiento es Q740/mes, y Socio de IA para Negocios es Q1,500/mes para ajustes continuos y ayuda prioritaria.' },
+      { q: '¿Hace falta el plan de soporte?', a: 'No, es opcional. El soporte es Q221/mes para ajustes continuos y ayuda prioritaria.' },
       { q: '¿Sobre qué está construido?', a: 'La Recepcionista de Texto funciona en tu número de WhatsApp Business y se conecta a un CRM en Notion que hacemos para ti, así cada conversación queda guardada y nada se pierde.' },
     ],
   },
@@ -219,7 +189,7 @@ export const products = [
     name: 'Recepcionista de Voz',
     tagline: 'Alguien que contesta el teléfono y los mensajes por ti',
     price: 'Q4,200',
-    priceNote: 'configuración · soporte opcional desde Q740/mes',
+    priceNote: 'configuración · soporte opcional Q221/mes',
     whatItIs: 'Una voz natural que contesta tus llamadas a toda hora, en inglés y español, toma los recados y te pasa las llamadas urgentes, para que nunca vuelvas a perder un cliente.',
     included: [
       'Todo lo de la Recepcionista de Texto',
@@ -231,7 +201,7 @@ export const products = [
     ],
     boundaries: [
       'Por el uso de las llamadas se le paga aparte a la empresa de llamadas unos $30 a $50 al mes. Se deja listo a costo.',
-      'El cuidado continuo es opcional, Q740/mes (Cuidado y Mantenimiento) o Q1,500/mes (Socio de IA para Negocios)',
+      'El soporte opcional es Q221/mes, sin costo de alta, cancela cuando quieras',
       'Solo atiende llamadas que entran. No hace llamadas salientes en frío, la ley no lo permite.',
       'Hace falta un número de teléfono propio que se pueda desviar',
       'Funciona por sí solo. NO hace falta el agente base para que conteste tus llamadas',
@@ -239,7 +209,7 @@ export const products = [
     delivery: 'En vivo en 2–3 días.',
     bestFor: 'Cualquier negocio que pierde llamadas fuera de horario o cuando está ocupado.',
     faqs: [
-      { q: '¿Cuáles son los costos de operación?', a: 'Por el uso de las llamadas se le paga aparte unos $30 a $50 al mes a la empresa de llamadas. Eso es a costo, sin margen para nosotros. El cuidado opcional es Q740/mes (Cuidado y Mantenimiento) o Q1,500/mes (Socio de IA para Negocios).' },
+      { q: '¿Cuáles son los costos de operación?', a: 'Por el uso de las llamadas se le paga aparte unos $30 a $50 al mes a la empresa de llamadas. Eso es a costo, sin margen para nosotros. El soporte opcional es Q221/mes, sin costo de alta, cancela cuando quieras.' },
       { q: '¿Hace falta el agente base para que funcione?', a: 'No. Contesta llamadas y mensajes por sí solo. El agente base es la capa opcional que atrapa, guarda y persigue los clientes.' },
       { q: '¿Puede hacer llamadas salientes?', a: 'No. Solo atiende las que entran. Las llamadas salientes en frío están prohibidas por ley.' },
       { q: '¿Sobre qué está construido?', a: 'La Recepcionista de Voz funciona con Vapi, la misma plataforma de voz con IA que usan los centros de llamadas empresariales, y se conecta a tu número de teléfono, tu Google Calendar y un CRM en Notion que hacemos para ti.' },

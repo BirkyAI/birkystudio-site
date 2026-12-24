@@ -63,7 +63,7 @@ export const TAG_TO_PRODUCTS = {
   // (decided 2026-10-08): Professional is the middle one, and the Starter/Premium
   // labels make the other two obvious once a reader is on the page.
   'web design': ['website-professional', 'self-editing-cms'],
-  'website audit': ['free-audit'],
+  'website audit': ['ai-agent-setup'],
   'wordpress': ['self-editing-cms'],
   'website builders': ['self-editing-cms'],
   'landing pages': ['content-engine'],
@@ -84,7 +84,7 @@ export const TAG_TO_PRODUCTS = {
   'selling online': ['self-editing-cms'],
   'online store': ['self-editing-cms'],
   'customer support': ['ai-agent-setup'],
-  'case study': ['free-audit', 'ai-agent-setup'],
+  'case study': ['custom-assessment', 'ai-agent-setup'],
 };
 
 const norm = (t) => t.trim().toLowerCase();
@@ -120,7 +120,7 @@ export function getRelatedProducts(post, catalog, max = 3) {
   }
   const ordered = [...new Set([...topical, ...generic])];
   // Nothing topical matched the catalog: point at the two entry points instead.
-  if (ordered.length < 2) ordered.push('free-audit', 'ai-agent-setup');
+  if (ordered.length < 2) ordered.push('custom-assessment', 'ai-agent-setup');
   return [...new Set(ordered)]
     .map((slug) => catalog.find((p) => p.slug === slug))
     .filter(Boolean)
