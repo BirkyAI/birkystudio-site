@@ -57,7 +57,14 @@ const productSchema = JSON.stringify({
         <span style="color:var(--bs-text-muted);font-size:1.1rem;">{product.priceNote}</span>
       </div>
 
-      <a href="/contact" class="btn btn-purple" style="font-size:1.05rem;padding:16px 36px;">Get Started →</a>
+      {product.payUrl ? (
+        <div style="display:flex;flex-wrap:wrap;gap:16px;align-items:center;">
+          <a href={product.payUrl} target="_blank" rel="noopener" class="btn btn-purple" style="font-size:1.05rem;padding:16px 36px;">{product.payLabel || 'Pay Securely via Wise →'}</a>
+          <a href="https://calendly.com/birky-studio/luna-jerney" target="_blank" rel="noopener" style="color:var(--bs-accent);font-size:1rem;font-weight:600;text-decoration:none;">Pick my time on the calendar →</a>
+        </div>
+      ) : (
+        <a href="/contact" class="btn btn-purple" style="font-size:1.05rem;padding:16px 36px;">Get Started →</a>
+      )}
     </div>
   </section>
 
@@ -166,7 +173,11 @@ const productSchema = JSON.stringify({
         Tell us what you need and we'll take it from there, delivered fast, no lock-in.
       </p>
       <div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;">
-        <a href="/contact" class="btn btn-purple" style="font-size:1.05rem;padding:16px 32px;">Get Started →</a>
+        {product.payUrl ? (
+          <a href={product.payUrl} target="_blank" rel="noopener" class="btn btn-purple" style="font-size:1.05rem;padding:16px 32px;">{product.payLabel || 'Pay Securely via Wise →'}</a>
+        ) : (
+          <a href="/contact" class="btn btn-purple" style="font-size:1.05rem;padding:16px 32px;">Get Started →</a>
+        )}
         <a href="/products" class="btn btn-outline" style="font-size:1.05rem;padding:16px 32px;border:2px solid var(--bs-accent);color:var(--bs-accent);border-radius:12px;text-decoration:none;font-weight:600;">Browse All Products</a>
       </div>
     </div>
