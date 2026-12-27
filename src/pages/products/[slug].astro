@@ -60,7 +60,6 @@ const productSchema = JSON.stringify({
       {product.payUrl ? (
         <div style="display:flex;flex-wrap:wrap;gap:16px;align-items:center;">
           <a href={product.payUrl} target="_blank" rel="noopener" class="btn btn-purple" style="font-size:1.05rem;padding:16px 36px;">{product.payLabel || 'Pay Securely via Wise →'}</a>
-          <a href="https://calendly.com/birky-studio/luna-jerney" target="_blank" rel="noopener" style="color:var(--bs-accent);font-size:1rem;font-weight:600;text-decoration:none;">Pick my time on the calendar →</a>
         </div>
       ) : (
         <a href="/contact" class="btn btn-purple" style="font-size:1.05rem;padding:16px 36px;">Get Started →</a>
