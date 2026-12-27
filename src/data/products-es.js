@@ -149,7 +149,7 @@ export const products = [
   // ─────────────── BLOQUES ───────────────
   {
     slug: 'text-receptionist',
-    category: 'Bloques',
+    category: 'Recepcionista',
     icon: '💬',
     accent: 'rgba(255,255,255,0.05)',
     name: 'Recepcionista de Texto',
@@ -182,7 +182,7 @@ export const products = [
   },
   {
     slug: 'voice-receptionist',
-    category: 'Bloques',
+    category: 'Recepcionista',
     icon: '📞',
     accent: 'rgba(255,45,149,0.16)',
     badge: 'Mejor Valor',
