@@ -52,7 +52,7 @@ Ve a [business.google.com](https://business.google.com) e inicia sesión con una
 - **Si tu negocio ya aparece en Google Maps**, búscalo, haz clic en "Claim this business" y sigue los pasos de verificación
 - **Si tu negocio todavía no aparece**, haz clic en "Add your business" y completa los datos básicos
 
-Google tendrá que verificar que realmente eres el dueño del negocio. Esto normalmente ocurre por medio de una tarjeta postal enviada a tu dirección, una llamada telefónica o un correo electrónico. La tarjeta postal tarda entre 5 y 14 días, pero la verificación por teléfono y por correo es instantánea si está disponible.
+Google tendrá que verificar que realmente eres el dueño del negocio, y no puedes elegir el método. En 2026 lo más común para los perfiles nuevos es un video: grabas un solo clip continuo y sin editar con tu teléfono mostrando tu ubicación, tus equipos o tu local y una prueba de que manejas el negocio, y Google lo revisa en un máximo de cinco días hábiles. A veces ofrecen en su lugar un código por teléfono o mensaje de texto, un código por correo o una videollamada en vivo, y la verificación por tarjeta postal, que antes tardaba unas dos semanas, hoy casi nunca se ofrece. Graba de una sola toma, con luz de día, y sigue la lista de comprobación que Google te muestra en la app.
 
 ### Paso 2: Completa todos los campos
 
@@ -107,7 +107,18 @@ Google Business Profile tiene una función de "Posts", piensa en ella como un mi
 - **Novedades**. "Ahora abrimos los domingos"
 - **Nuevos productos o servicios**, muestra lo que hay de nuevo
 
-Los posts expiran después de siete días (los eventos expiran después de la fecha del evento), así que intenta publicar al menos una vez por semana. Toma dos minutos y le indica a Google que tu negocio está activo.
+Los posts no desaparecen después de una semana como dicen muchas guías antiguas. La ayuda actual de Google indica que los posts con más de seis meses se archivan, a menos que les pongas un rango de fechas, y las ofertas y los eventos simplemente corren por las fechas que les asignes. Es una vida útil larga, pero un post de hace seis meses ya no te ayuda, así que trata de publicar al menos una vez por semana. Toma dos minutos y le indica a Google que tu negocio está activo.
+
+## ¿Cuánto tarda tu perfil en traerte clientes?
+
+Un Google Business Profile no es un interruptor que se enciende. Aquí tienes un cronograma realista.
+
+- **Semana 1:** el perfil sale a la luz y empieza a aparecer en Google Maps y en la búsqueda local
+- **Semanas 2 a 4:** apareces para el nombre de tu negocio casi de inmediato, y la visibilidad en búsquedas tipo "cerca de mí" crece a medida que se acumulan reseñas y fotos
+- **Meses 2 a 3:** con un flujo constante de reseñas y un post semanal, la mayoría de los negocios locales ve un aumento medible en llamadas y solicitudes de cómo llegar
+- **En adelante:** la propia guía de Google dice que un perfil completo hace que la gente sea alrededor de un 70% más propensa a visitarte y un 50% más propensa a considerar comprar
+
+Si tu perfil lleva meses en línea sin reseñas y sin posts, ese es el cuello de botella, no el listing en sí.
 
 ## Errores comunes que debes evitar
 
@@ -120,6 +131,20 @@ Los posts expiran después de siete días (los eventos expiran después de la fe
 **Usar una dirección falsa.** Si trabajas desde casa, Google ofrece una opción de "service area" (área de servicio) para que no tengas que mostrar la dirección de tu casa. No uses una dirección falsa. Google suspende los perfiles que lo hacen.
 
 **Llenar el nombre de tu negocio con palabras clave.** "Pastelería María Guatemala Mejores Pasteles Pasteles de Boda" hará que marquen y suspendan tu perfil. Usa tu nombre real.
+
+## Preguntas frecuentes sobre Google Business Profile
+
+**¿Cuánto cuesta un Google Business Profile?**
+Nada. El perfil, los posts, las fotos, las respuestas a reseñas y las estadísticas son gratis. El único costo es tu tiempo: unos 30 minutos para configurarlo y unos minutos por semana para mantenerlo. No necesitas anuncios pagados para aparecer en la búsqueda local.
+
+**¿Puedo tener un Google Business Profile sin un local?**
+Sí. Si trabajas desde casa o vas a donde están tus clientes, usa la opción de "área de servicio" en lugar de una dirección física. Enumeras las zonas que cubres y la dirección de tu casa queda privada. Elige la configuración correcta desde el principio, porque cambiarla después puede activar una nueva ronda de verificación.
+
+**¿Cuántas reseñas necesito para aparecer en la búsqueda local?**
+No hay un número mágico. De tres a cinco reseñas honestas de clientes recientes te ponen por delante de la mayoría de tus competidores locales, y el impulso importa más que el volumen. Lo que te mueve más rápido es un goteo constante de reseñas nuevas más una respuesta tuya a cada una.
+
+**¿Necesito un sitio web para tener un Google Business Profile?**
+No, pero ayuda. Google te permite listar un perfil con número de teléfono y sin sitio web, y muchos negocios locales empiezan así. Un sitio simple te da un lugar al que la gente puede llegar y te permite enlazar el perfil con tus servicios, así que agrégalo lo antes posible.
 
 ## Mantenlo simple, mantenlo actualizado
 

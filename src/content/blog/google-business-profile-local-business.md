@@ -52,7 +52,7 @@ Go to [business.google.com](https://business.google.com) and sign in with a Goog
 - **If your business already shows up on Google Maps**, search for it, click "Claim this business," and follow the verification steps
 - **If your business doesn't appear yet**, click "Add your business" and fill in the basics
 
-Google will need to verify that you actually own the business. This usually happens through a postcard mailed to your address, a phone call, or an email. The postcard takes 5–14 days, but phone and email verification are instant if available.
+Google will need to verify that you actually own the business, and you do not get to choose the method. In 2026 the default for most new profiles is a video: you record one continuous, unedited clip on your phone showing your location, your equipment or premises, and proof that you run the business, and Google reviews it in up to five business days. A phone or text code, an email code or a live video call are sometimes offered instead, and postcard verification, which once took about two weeks, is now rarely offered. Record in one take, in daylight, and follow the checklist Google shows you inside the app.
 
 ### Step 2: Fill In Every Field
 
@@ -107,7 +107,18 @@ Google Business Profile has a "Posts" feature, think of it as a mini social medi
 - **Updates**. "We're now open on Sundays"
 - **New products or services**, show people what's new
 
-Posts expire after seven days (events expire after the event date), so try to post at least once a week. It takes two minutes and signals to Google that your business is active.
+Posts do not disappear after a week the way many older guides still claim. Google's current help says posts older than six months are archived unless a date range is set, and offers and events simply run for the dates you give them. That is a long shelf life, but a stale six-month-old update does not help you, so aim to post at least once a week. It takes two minutes and signals to Google that your business is active.
+
+## How Long Until Your Profile Brings You Customers?
+
+A Google Business Profile is not a switch you flip. Here is a realistic timeline.
+
+- **Week 1:** the profile goes live and starts showing in Google Maps and local search
+- **Weeks 2 to 4:** you rank for your own business name almost immediately, and "near me" visibility builds as reviews and photos accumulate
+- **Months 2 to 3:** with a steady flow of reviews and a weekly post, most local businesses see a measurable lift in calls and direction requests
+- **Ongoing:** Google's own guidance says a complete profile makes people about 70% more likely to visit and 50% more likely to consider buying
+
+If your profile has been live for months with no reviews and no posts, that is the bottleneck, not the listing itself.
 
 ## Common Mistakes to Avoid
 
@@ -120,6 +131,20 @@ Posts expire after seven days (events expire after the event date), so try to po
 **Using a fake address.** If you work from home, Google offers a "service area" option so you don't have to display your home address. Don't use a fake address. Google suspends profiles that do.
 
 **Keyword stuffing your business name.** "Maria's Bakery Guatemala City Best Cakes Wedding Cakes" will get your profile flagged and suspended. Use your real name.
+
+## Frequently Asked Questions About Google Business Profiles
+
+**How much does a Google Business Profile cost?**
+Nothing. The profile, the posts, the photos, the review replies and the insights are all free. The only cost is your time, around 30 minutes to set up and a few minutes a week to maintain. No paid ads are needed to show up in local search.
+
+**Can I have a Google Business Profile without a shop?**
+Yes. If you work from home or go to your customers, use the "service area" setting instead of a street address. You list the areas you cover and your home address stays private. Choose the right setup from the start, because switching later can trigger a fresh round of verification.
+
+**How many reviews do I need to show up in local search?**
+There is no magic number. Three to five honest reviews from recent customers put you ahead of most local competitors, and momentum matters more than volume. What moves you fastest is a steady trickle of new reviews plus a reply from you to each one.
+
+**Do I need a website to have a Google Business Profile?**
+No, but it helps. Google lets you list a profile with a phone number and no website, and many local businesses start there. A simple site still gives people somewhere to land and lets you link the profile to your services, so add one as soon as you can.
 
 ## Keep It Simple, Keep It Updated
 

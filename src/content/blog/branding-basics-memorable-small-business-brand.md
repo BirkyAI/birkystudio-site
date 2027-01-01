@@ -55,7 +55,7 @@ Choose one font family for headings and one for body text. Keep it simple:
 - **Heading font**, something with personality (but still readable)
 - **Body font**, clean and easy to read at small sizes
 
-Google Fonts offers hundreds of free options. Stick to fonts that work well in both English and Spanish if you serve bilingual customers.
+Google Fonts now lists close to 2,000 free families, so you have more than enough to work with. Stick to fonts that render accents cleanly and that work well in both English and Spanish if you serve bilingual customers.
 
 ### Logo
 
@@ -111,12 +111,36 @@ A brand style guide is a simple document that captures all your branding decisio
 
 Share this guide with anyone who creates content for your business, employees, freelancers, or marketing partners. It keeps everyone aligned.
 
+## Branding in Two Languages: What Changes When You Serve English and Spanish Speakers
+
+If you sell in both English and Spanish, as many businesses in Guatemala do, your brand has to survive the switch.
+
+- **Choose fonts that carry accents.** Not every display font renders á, é, í, ó, ú and ñ cleanly. Test your heading font on a word like "Diseño" or "Café" before you commit to it.
+- **Let Spanish run longer.** The same sentence is usually 15% to 25% longer in Spanish. Buttons, banners and calls to action need room to grow without breaking the layout.
+- **Keep the tone, not the words.** A friendly English voice should still read as friendly in Spanish. Translate the feeling first, then the sentence.
+- **Use one visual system, two languages.** The colors, the logo and the layout stay identical; only the words change. Customers should recognise you instantly in either language.
+- **Pick a default language.** Write in the language you are strongest in first, then translate well, rather than translating word for word from whichever draft happens to be older.
+
 ## Common Branding Mistakes to Avoid
 
 - **Changing your look every few months**, consistency builds recognition. Pick a direction and commit to it for at least a year.
 - **Copying competitors**, inspiration is fine, but your brand should feel uniquely yours.
 - **Ignoring your online presence**, your website and social profiles are often the first impression. Make sure they reflect your brand.
 - **Overcomplicating things**, simple brands are more memorable than complex ones. Less is almost always more.
+
+## Frequently Asked Questions About Branding for Small Businesses
+
+**How much does branding cost for a small business?**
+It ranges from almost nothing to several thousand dollars. You can start with a template logo and a free palette for under $50, or work with a designer on a custom logo, palette and one-page guide for a few hundred. The return comes from using it consistently, not from the size of the invoice.
+
+**Do I need a logo before I build a website?**
+It helps, but it is not a blocker. If you have a clean text-based logo set in your brand fonts, you can launch the site and upgrade the logo later. What you cannot skip is the palette and the fonts, because every page depends on them.
+
+**How often should I change my brand?**
+Rarely, and never out of boredom. A logo and a palette should hold for at least five years. Refresh your photography and your content regularly, but keep the core identity stable so recognition has time to build.
+
+**What is the single most important branding asset?**
+Consistency. A simple brand applied the same way everywhere beats a beautiful one applied differently on every platform. If you only fix one thing this year, fix the consistency.
 
 ## Your Brand Starts Today
 

@@ -55,7 +55,7 @@ Elige una familia tipográfica para los títulos y una para el texto del cuerpo.
 - **Tipografía de títulos**, algo con personalidad (pero que siga siendo legible)
 - **Tipografía de cuerpo**, limpia y fácil de leer en tamaños pequeños
 
-Google Fonts ofrece cientos de opciones gratis. Quédate con tipografías que funcionen bien tanto en inglés como en español si atiendes a clientes bilingües.
+Google Fonts ahora reúne cerca de 2.000 familias gratis, así que tienes de sobra con qué trabajar. Quédate con tipografías que rendericen los acentos con limpieza y que funcionen bien tanto en inglés como en español si atiendes a clientes bilingües.
 
 ### Logo
 
@@ -111,12 +111,36 @@ Una guía de estilo de marca es un documento simple que reúne todas tus decisio
 
 Comparte esta guía con cualquiera que cree contenido para tu negocio: empleados, freelancers o socios de marketing. Mantiene a todos alineados.
 
+## La marca en dos idiomas: qué cambia cuando atiendes a anglohablantes e hispanohablantes
+
+Si vendes en inglés y en español, como hacen muchos negocios en Guatemala, tu marca tiene que sobrevivir al cambio.
+
+- **Elige tipografías que lleven acentos.** No toda tipografía decorativa renderiza bien á, é, í, ó, ú y ñ. Prueba tu tipografía de títulos con una palabra como "Diseño" o "Café" antes de decidirte.
+- **Deja que el español respire más.** La misma frase suele ser entre un 15% y un 25% más larga en español. Los botones, los banners y los llamados a la acción necesitan espacio para crecer sin romper el diseño.
+- **Conserva el tono, no las palabras.** Una voz cercana en inglés también debe sentirse cercana en español. Traduce primero la sensación y después la frase.
+- **Un sistema visual, dos idiomas.** Los colores, el logo y el diseño se mantienen idénticos; solo cambian las palabras. Tus clientes deben reconocerte al instante en cualquiera de los dos idiomas.
+- **Elige un idioma por defecto.** Escribe primero en el idioma en el que eres más fuerte y luego traduce bien, en lugar de traducir palabra por palabra desde el borrador que sea más antiguo.
+
 ## Errores comunes de marca que debes evitar
 
 - **Cambiar tu imagen cada pocos meses**, la consistencia genera reconocimiento. Elige una dirección y mantente en ella al menos un año.
 - **Copiar a tus competidores**, inspirarte está bien, pero tu marca debe sentirse única, tuya.
 - **Ignorar tu presencia en línea**, tu sitio web y tus perfiles sociales son muchas veces la primera impresión. Asegúrate de que reflejen tu marca.
 - **Complicar demasiado las cosas**, las marcas simples son más memorables que las complejas. Menos casi siempre es más.
+
+## Preguntas frecuentes sobre marca para pequeños negocios
+
+**¿Cuánto cuesta la marca para un pequeño negocio?**
+Va desde casi nada hasta varios miles de dólares. Puedes empezar con un logo de plantilla y una paleta gratis por menos de $50, o trabajar con un diseñador en un logo, una paleta y una guía de una página por unos cientos. El retorno viene de usarla con consistencia, no del tamaño de la factura.
+
+**¿Necesito un logo antes de crear mi sitio web?**
+Ayuda, pero no es obligatorio. Si tienes un logo limpio basado en texto con las tipografías de tu marca, puedes lanzar el sitio y mejorar el logo después. Lo que no puedes saltarte es la paleta y las tipografías, porque cada página depende de ellas.
+
+**¿Con qué frecuencia debo cambiar mi marca?**
+Rara vez, y nunca por aburrimiento. Un logo y una paleta deben durar al menos cinco años. Renueva tus fotos y tu contenido con regularidad, pero mantén la identidad central estable para que el reconocimiento tenga tiempo de construirse.
+
+**¿Cuál es el activo de marca más importante?**
+La consistencia. Una marca simple aplicada igual en todas partes supera a una hermosa aplicada de forma distinta en cada plataforma. Si solo vas a arreglar una cosa este año, arregla la consistencia.
 
 ## Tu marca empieza hoy
 
